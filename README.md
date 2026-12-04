@@ -38,7 +38,7 @@
 
 ## 소개 영상
 
-https://github.com/user-attachments/assets/985272df-b528-4129-8045-7a8ea42b80f6
+https://github.com/user-attachments/assets/80e37249-6ad1-4d2a-9543-1a8deb6fa1d4
 
 ## 화면 예시
 
