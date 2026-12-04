@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="52" viewBox="0 0 248 52" role="img" aria-label="최신 버전 받기 Windows 10/11 64비트">
+  <rect x="0.5" y="0.5" width="247" height="51" rx="8" fill="#1f883d" stroke="#1a7f37"/>
+  <g fill="#fff"><rect x="26" y="14" width="3.5" height="13"/><path d="M20 23.5 L27.75 32 L35.5 23.5 Z"/><rect x="19" y="35" width="17.5" height="2.5" rx="1"/></g>
+  <text x="52" y="24" fill="#fff" font-family="'Malgun Gothic','Noto Sans KR',sans-serif" font-size="15.5" font-weight="700">최신 버전 받기</text>
+  <text x="52" y="40" fill="#d6f5dd" font-family="'Malgun Gothic','Noto Sans KR',sans-serif" font-size="11">Windows 10/11 64비트 · ZIP</text>
+</svg>
