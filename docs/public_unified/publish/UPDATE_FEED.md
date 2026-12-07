@@ -46,7 +46,7 @@
 ## 서명
 
 - 서명 대상은 `manifest`를 키 이름 순서로, 빈칸 없이 적은 UTF-8 JSON 앞에 `barogeubun-update-manifest/1` 한 줄(줄바꿈 포함)을 붙인 바이트입니다.
-- 서명 방식은 Ed25519(RFC 8032)입니다. 프로그램에는 공개 키만 들어 있습니다(`kedufine_core/update_public_key.py`).
+- 서명 방식은 Ed25519(RFC 8032)입니다. 프로그램에는 공개 키만 들어 있습니다.
 - 개인 키는 게시하는 PC의 `%USERPROFILE%\.kedufine_release\update_signing_ed25519.key`에만 둡니다. 저장소에 넣지 않습니다. 키가 없으면 게시 스크립트가 멈춥니다.
 - `scriptChanged`는 이 버전에서 확장 프로그램도 바뀌었는지입니다. 바뀌었으면 업데이트 뒤 스토어가 확장 프로그램을 자동으로 업데이트한다고 안내합니다.
 

@@ -7,7 +7,7 @@ SHA-256은 파일 내용으로 계산한 64자리 확인값입니다. 파일이 
 배포판마다 SHA-256 값을 다음 위치에 똑같이 적습니다.
 
 1. **배포판 본문**의 '내려받기' 표
-2. **내려받을 파일(Assets)**: ZIP과 같은 이름에 `.sha256`을 붙인 텍스트 파일(예: `barogeubun-3.1.1-windows-x64.zip.sha256`)
+2. **내려받을 파일(Assets)**: ZIP과 같은 이름에 `.sha256`을 붙인 텍스트 파일(예: `barogeubun-3.2.2-windows-x64.zip.sha256`)
 3. 같은 버전을 GitHub와 GitLab에 모두 올리는 경우에는, **두 곳의 배포판 본문**에 같은 값을 적습니다. 한쪽 페이지만 바뀌어도 서로 비교해 알아챌 수 있습니다.
 
 이 값은 영문 소문자와 숫자로 된 64자리입니다. 이미 올린 버전의 ZIP은 다시 만들거나 바꾸지 않습니다. 고칠 일이 생기면 새 버전 번호로 올립니다.
@@ -19,7 +19,7 @@ SHA-256은 파일 내용으로 계산한 64자리 확인값입니다. 파일이 
 ZIP을 내려받은 폴더에서 PowerShell을 열고 아래 명령을 실행합니다.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\barogeubun-3.1.1-windows-x64.zip
+Get-FileHash -Algorithm SHA256 .\barogeubun-3.2.2-windows-x64.zip
 ```
 
 실행 결과의 `Hash` 값을 배포판 페이지에 적힌 값과 비교합니다. PowerShell은 대문자로 보여 주지만 대소문자는 상관없습니다.
@@ -27,7 +27,7 @@ Get-FileHash -Algorithm SHA256 .\barogeubun-3.1.1-windows-x64.zip
 배포판의 값을 넣어 바로 비교할 수도 있습니다.
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 .\barogeubun-3.1.1-windows-x64.zip).Hash -eq '45558cf9fe85f219dde77a49770b9c6257f044fd695984f0c0a361c63ed8fdfd'
+(Get-FileHash -Algorithm SHA256 .\barogeubun-3.2.2-windows-x64.zip).Hash -eq '898d67436c2ce8e178c3b20560c778f081097d748ed565ad31014c729c27618a'
 ```
 
 `True`가 나오면 같은 파일입니다.
@@ -35,7 +35,7 @@ Get-FileHash -Algorithm SHA256 .\barogeubun-3.1.1-windows-x64.zip
 ### 명령 프롬프트(cmd)
 
 ```bat
-certutil -hashfile barogeubun-3.1.1-windows-x64.zip SHA256
+certutil -hashfile barogeubun-3.2.2-windows-x64.zip SHA256
 ```
 
 두 번째 줄에 나오는 값을 비교합니다.
