@@ -1,3 +1,5 @@
+<div align="center">
+
 <p align="center">
   <img src="readme/app_icon.png" width="104" alt="바로그분 아이콘">
 </p>
@@ -37,6 +39,8 @@
   <a href="#업데이트"><strong>업데이트</strong></a> ·
   <a href="#문제가-생기면"><strong>문제 해결</strong></a>
 </p>
+
+</div>
 
 > **K-에듀파인의 공식 프로그램인가요?**<br>
 > 아니요. K-에듀파인이나 운영 기관의 공식 제품이 아닌 비공식 업무 보조 도구예요. 추천과 자동 처리는 정확성을 보장하지 않으니, 처리 전후에 결과를 꼭 확인해요.
